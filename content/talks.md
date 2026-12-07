@@ -12,7 +12,7 @@ description: "Paper presentations, talks, panel discussions and podcasts by Raje
 
 #### 2026
 
-+ "From tariffs to turmoil: Trade policy uncertainty and export dynamics in India", at the Workshop on Open Economy Macroeconomics, CDS Trivandrum (January); Annual Macroeconomics Conference, Shiv Nadar University (February); xKDR Cross Border Flows workshop, Goa (July); ICRIER, Delhi (September).
++ "From tariffs to turmoil: Trade policy uncertainty and trade dynamics in India", at the Workshop on Open Economy Macroeconomics, CDS Trivandrum (January); Annual Macroeconomics Conference, Shiv Nadar University (February); xKDR Cross Border Flows workshop, Goa (July); ICRIER, Delhi (September); Osnabrück University, Germany (November).
 + "Tackling India's jobs plight: Underutilised levers and lessons from China", at The Trustbridge Foundation, Delhi (September).
 + "Exchange rate regime durability in a turbulent world", at the xKDR Cross Border Flows workshop, Goa (July).
 + "China's and India's mirror development cases, with a special focus on investment", at Osnabrück University, Germany (June).
