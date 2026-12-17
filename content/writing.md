@@ -12,6 +12,7 @@ description: "Newspaper columns and blog posts by Rajeswari Sengupta."
 
 #### 2026
 
++ [Rising retail credit: A party spoiler?](https://rasemedia.blogspot.com/2026/12/rising-retail-credit-party-spoiler.html), *Business Standard*, December 14. kw: household debt, retail credit, banking.
 + [On inflation targeting, what the RBI needs to do](https://indianexpress.com/article/opinion/columns/india-rbi-inflation-targeting-framework-review-11002090/), *Indian Express*, December 12. kw: inflation targeting, monetary policy, RBI.
 + [Rules, discretion and corporate bonds](https://rasemedia.blogspot.com/2026/12/rules-discretion-and-corporate-bonds.html) (with Ajay Shah), *Business Standard*, December 7. kw: capital controls, corporate bonds, RBI.
 + [Is the RBI behind the curve?](https://rasemedia.blogspot.com/2026/11/is-rbi-behind-curve.html), *Business Standard*, November 17. kw: inflation, monetary policy, RBI.
