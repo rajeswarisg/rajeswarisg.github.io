@@ -91,6 +91,7 @@ description: "Journal publications, working papers and book chapters by Rajeswar
 
 #### Open economy macroeconomics
 
++ [India in the eye of the storm: How to read the rupee's weakness](https://www.bruegel.org/working-paper/india-eye-storm-how-read-rupees-weakness) (with Alicia Garcia-Herrero), Bruegel Working Paper 37/2026, December 2026.
 + [Capital account openness in India and a comparison with China: Then versus now](http://www.igidr.ac.in/pdf/publication/WP-2022-005.pdf) (with Nidhi Aggarwal and Sanchit Arora), IGIDR Working Paper 2022-005, May 2022.
 + [Capital account liberalisation in a large emerging economy: An analysis of onshore-offshore arbitrage](http://www.igidr.ac.in/working-paper-30/) (with Nidhi Aggarwal and Sanchit Arora), IGIDR Working Paper 2021-013, April 2021.
 + [Evolution of capital controls on foreign institutional investment in India](http://www.igidr.ac.in/pdf/publication/WP-2019-034.pdf) (with Radhika Pandey, Aatmin Shah and Bhargavi Zaveri), IGIDR Working Paper 2019-034, November 2019.
