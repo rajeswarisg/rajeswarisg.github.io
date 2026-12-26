@@ -133,6 +133,7 @@ description: "Paper presentations, talks, panel discussions and podcasts by Raje
 
 ## Podcasts
 
++ [Why India makes it so hard to grow & get hired: The future of the Indian economy, unfiltered](https://www.youtube.com/watch?v=-0mJp9RtrlU), *The 1% Club*, hosted by Sharan Hegde, December 17, 2026.
 + [Inflation crosses 6%: Did RBI act too late?](https://www.youtube.com/watch?v=JDhzMcPurQo), *The Morning Brief Decode* (The Economic Times), November 17, 2026.
 + [India's 7.8% GDP growth has an unanswered question](https://www.youtube.com/watch?v=UoqtGvahHbY&t=838s), *How India's Economy Works* (The Core), September 9, 2026.
 + [The Core Report on the rupee's trajectory](https://www.youtube.com/watch?v=5X7tJThShCI), hosted by Govindraj Ethiraj, May 22, 2026.
